@@ -2,8 +2,13 @@
 
 [![CI](https://github.com/A-Raja/grok-quant-catalyst-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/A-Raja/grok-quant-catalyst-engine/actions/workflows/ci.yml)
 
-> **Live Production Platform:** **[https://stocks.ramethi.com/](https://stocks.ramethi.com/)** *(SSL Deployment)*  
-> **Notice:** Proprietary quantitative models, factor definitions, scoring formulas, and execution strategies are maintained in a **private core repository**. This public showcase documents the system architecture and open-sources the **xAI Grok 4.7 Structured Extraction & Deterministic Numeric Grounding SDK**.
+> **Notice:** Proprietary quantitative models, factor definitions, scoring formulas, and live trading strategies are maintained in a **private core repository**. This public showcase presents a sanitized architecture preview and open-sources the **xAI Grok 4.7 Structured Extraction & Deterministic Numeric Grounding SDK**.
+
+---
+
+## System Interface Preview (Sanitized Demo Data)
+
+![Quant Terminal Sanitized Demo Preview](docs/images/quant_terminal_demo.png)
 
 ---
 
@@ -15,7 +20,7 @@ flowchart LR
     B --> C["xAI Grok Structured Extractor (grok-4.7)"]
     C --> D["Deterministic Numeric Grounding Layer"]
     D --> E["Multi-GPU Batch Inference Worker Pool"]
-    E --> F["Production Web Dashboard (stocks.ramethi.com)"]
+    E --> F["Private Production Quant Terminal"]
 ```
 
 ---
